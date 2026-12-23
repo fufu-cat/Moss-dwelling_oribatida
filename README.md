@@ -1,8 +1,10 @@
 # Moss-dwelling_oribatida
 
-This repository contains the data and R scripts used for the manuscript:
+This repository contains the data and R scripts used for the manuscript.
 
-**Multidimensional Beta Diversity Dominated by Replacement Reveals Hidden Complementarity of Moss-Associated Oribatid Mites in Alpine Petrifying Springs**
+If this repository helps your research, please cite our paper:
+
+## Zhou, Y., Wei, Q., Li, C. et al. Multidimensional beta diversity dominated by replacement reveals hidden complementarity of moss-associated oribatid mites in alpine petrifying springs. Exp Appl Acarol 97, 69 (2026). https://doi.org/10.1007/s10493-026-01221-z ##
 
 ## Overview
 
